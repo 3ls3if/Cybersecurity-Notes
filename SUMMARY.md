@@ -603,6 +603,8 @@
     * [SOX](readme/grc-frameworks/sox.md)
     * [GDPR](readme/grc-frameworks/gdpr.md)
     * [ISO 27001](readme/grc-frameworks/iso-27001.md)
+  * [🤖 Hacking MCP servers](readme/hacking-mcp-servers/README.md)
+    * [Weaponizing MCP: From Endpoint Discovery to Admin Takeover via Tool Argument Injection](readme/hacking-mcp-servers/weaponizing-mcp-from-endpoint-discovery-to-admin-takeover-via-tool-argument-injection.md)
 * [🦹 REAL WORLD && CTF](real-world-and-and-ctf/README.md)
   * [⚛️ Scripts and Systems](real-world-and-and-ctf/scripts-and-systems/README.md)
     * [R: Code Execution](real-world-and-and-ctf/scripts-and-systems/r-code-execution.md)

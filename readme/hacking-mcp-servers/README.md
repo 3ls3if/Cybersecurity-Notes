@@ -1,0 +1,2 @@
+# 🤖 Hacking MCP servers
+
