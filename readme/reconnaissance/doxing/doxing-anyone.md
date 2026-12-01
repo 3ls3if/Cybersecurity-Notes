@@ -77,6 +77,7 @@ End
 * **EmailHippo**: Email verification tool.
 * [**Voila Norbert**](https://www.voilanorbert.com/): Email search and verification tool.
 * [**Hudson Rock**](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools): Check if a specific asset was compromised by the Infostealer malware (free)
+* [**Dark Radar**](https://investigation.darkradar.com/investigate): Check if a domain, email address or username appears in infostealer logs (free summary and API)
 
 #### Reverse Image Search and Metadata
 
