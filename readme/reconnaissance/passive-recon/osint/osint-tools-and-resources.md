@@ -29,4 +29,5 @@ Online sources that should be searched include:
 * [Creepy](https://www.geocreepy.com/)
 * [OSINT Tools](https://securitytrails.com/blog/osint-tools)
 * [https://epieos.com/](https://epieos.com/)
+* [UserSearch](https://usersearch.com/) — Username, email and phone searches with premium OSINT data from multiple providers. Some username checks need no account; full access requires an account and premium data is paid.
 
